@@ -10,7 +10,7 @@
 
 https://www.reddit.com/r/rust/comments/5jq5j3/introducing_raster_an_image_processing_library/
 
-* Perform all transformations in linear color space. [Here](http://blog.johnnovak.net/2016/09/21/what-every-coder-should-know-about-gamma/) is a good explanation why that matters.
+* Perform all transformations in linear color space. [Here](http://blog.johnnovak.net/2016/09/21/what-every-coder-should-know-about-gamma/) is a good explanation why that matters. More [comprehensive article](https://web.archive.org/web/20160112115812/http://www.4p8.com/eric.brasseur/gamma.html#introduction) on gamma.
 
 * Allow to store intermediate images with higher precision. 8 bit per color is too low and will cause rounding errors after each operation. I think the best option is f32 for each channel component which store linear values and are not automatically clamped to 0-1 range.
 
